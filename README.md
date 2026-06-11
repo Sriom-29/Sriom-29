@@ -27,7 +27,7 @@
 
 - 📫 How to reach me @gmail.com
 
-- 📄 Know about my experiences [https://www.linkedin.com/in/sriom-kant-aa4ba22a2?utm_source=share_via&utm_content=profile&utm_medium=member_android]
+- 📄 Know about my experiences [https://www.linkedin.com/in/sriom-kant-aa4ba22a2]
 
 - ⚡ Fun fact Code , Create, conquer...
 
@@ -38,7 +38,7 @@
   <a href="https://twitter.com/palakbhatn7240" target="_blank">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/twitter/twitter-original.svg" alt="Twitter" height="30" width="40">
   </a>
-  <a href="https://linkedin.com/in/palakbhatnagar" target="_blank">
+  <a href="https://www.linkedin.com/in/sriom-kant-aa4ba22a2" target="_blank">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40">
   </a>
   <a href="https://stackoverflow.com/users/palakbhatnagar" target="_blank">
